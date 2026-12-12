@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>KTH Formula Student</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- =============== NAV =============== -->
+<header class="anav" id="anav">
+  <a href="index.html" class="anav__brand">
+    <img class="anav__brand-logo" src="assets/logos/kth-formula-student-new.png" width="1180" height="454" alt="KTH Formula Student" />
+  </a>
+  <nav class="anav__links" id="anavLinks">
+    <a href="index.html" class="is-current" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="cars.html">Cars</a>
+    <a href="team.html">Team</a>
+    <a href="partners.html">Partners</a>
+    <a href="join.html">Join</a>
+  </nav>
+  <div class="anav__actions">
+    <button class="anav__toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="anavLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+<!-- =============== HERO =============== -->
+<section class="hero" id="hero">
+  <video
+    class="hero__video"
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="auto"
+    poster=""
+  >
+    <source src="hero.mp4" type="video/mp4" />
+  </video>
+
+  <div class="hero__scrim" aria-hidden="true"></div>
+
+  <div class="hero__content">
+    <h1 class="hero__title">
+      Electric.<br />
+      Driverless.
+      <em>Student-led.</em>
+    </h1>
+    <p class="hero__sub">
+      We are a student-led engineering team at KTH Royal Institute of Technology.
+      Together, we design, build and test an electric race car to compete in Formula Student.
+    </p>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true">
+    <span>SCROLL</span>
+    <span class="hero__scroll-line"></span>
+  </div>
+</section>
+
+<!-- =============== VISION / ABOUT US (from M4, with extra motion + photo) =============== -->
+<section class="vision" id="vision">
+  <header class="vsh">
+    <span class="vsh__label">Our vision</span>
+    <span class="vsh__rule"></span>
+  </header>
+
+  <div class="vision__inner">
+    <h2 class="vision__title fade-in" data-delay="1">
+      We <span class="hl">design</span>, <span class="hl">build</span> and
+      <span class="hl">race</span> a car <em>together</em>.
+    </h2>
+
+    <div class="vision__cols">
+      <p class="fade-in" data-delay="2">
+        <strong>KTH Formula Student is a nonprofit project.</strong> Students from different programmes work together on the car, from the first design drawings to testing at the track.
+      </p>
+      <p class="fade-in" data-delay="3">
+        At international Formula Student competitions, we put our car and engineering decisions to the test. The team competes in static and dynamic events, where both the design and performance of the car are evaluated.
+      </p>
+    </div>
+
+    <figure class="photo photo--16-9 vision__figure fade-in" data-delay="2">
+      <div class="photo__box"><img src="img-vision.jpg" alt="The team at work in the garage on Brinellvägen" /></div>
+    </figure>
+  </div>
+</section>
+
+<!-- =============== FILM =============== -->
+<section class="afilm" id="film">
+  <header class="ash ash--light">
+    <span class="ash__label">The Film</span>
+    <span class="ash__rule"></span>
+  </header>
+
+  <div class="afilm__grid">
+    <div class="afilm__copy fade-in">
+      <h2 class="afilm__title">A season with <em>KTH Formula Student</em></h2>
+      <p class="afilm__lede">Our 2025/26 season documentary takes you behind the scenes of KTH Formula Student, a team of around 100 students at KTH Royal Institute of Technology in Stockholm.</p>
+      <p class="afilm__lede">The film follows the team throughout the season, from everyday work in the workshop to international competitions in Switzerland and the Czech Republic. It offers an insight into the engineering, preparation and teamwork that go into a Formula Student season, as well as the people who make it possible.</p>
+      <a href="https://www.youtube.com/watch?v=0XqgGYTkRv4&t=487s" target="_blank" rel="noopener" class="abtn abtn--amber"><span>Watch the film</span><span class="abtn__arrow">▶</span></a>
+    </div>
+
+    <figure class="afilm__frame fade-in" data-delay="1" data-video="0XqgGYTkRv4" data-video-start="487" tabindex="0" role="button" aria-label="Play the film">
+      <img class="afilm__thumb" src="https://img.youtube.com/vi/0XqgGYTkRv4/maxresdefault.jpg" alt="" loading="lazy" />
+      <div class="afilm__scan" aria-hidden="true"></div>
+      <div class="afilm__play"><span>▶</span></div>
+    </figure>
+  </div>
+</section>
+
+<!-- =============== PILLARS — "What we do" (from M4, with per-card photos) =============== -->
+<section class="pillars" id="what-we-do">
+  <div class="pillars__inner">
+    <header class="vsh vsh--light">
+      <span class="vsh__label">What we do</span>
+      <span class="vsh__rule"></span>
+    </header>
+
+    <div class="pillars__grid">
+      <article class="pillar fade-in">
+        <figure class="pillar__photo photo"><div class="photo__box"><img src="img-design.jpg" alt="Design and CAD review in the garage" /></div></figure>
+        <div class="pillar__body">
+          <h3 class="pillar__title">Design</h3>
+          <p class="pillar__desc">Our subgroups design and review the car together so the mechanical, electrical and software systems work as one.</p>
+        </div>
+      </article>
+
+      <article class="pillar pillar--amber fade-in" data-delay="1">
+        <figure class="pillar__photo photo"><div class="photo__box"><img src="img-manufacture.jpg" alt="In-house manufacturing on the shop floor" /></div></figure>
+        <div class="pillar__body">
+          <h3 class="pillar__title">Manufacture</h3>
+          <p class="pillar__desc">We make and assemble components in our workshop and work with industry partners on specialist processes.</p>
+        </div>
+      </article>
+
+      <article class="pillar pillar--teal fade-in" data-delay="2">
+        <figure class="pillar__photo photo"><div class="photo__box"><img src="img-test.jpg" alt="Shakedown and track testing" /></div></figure>
+        <div class="pillar__body">
+          <h3 class="pillar__title">Test</h3>
+          <p class="pillar__desc">We test individual systems and the complete car and use track data to check our designs.</p>
+        </div>
+      </article>
+
+      <article class="pillar pillar--cream fade-in" data-delay="3">
+        <figure class="pillar__photo photo"><div class="photo__box"><img src="img-compete.jpg" alt="Competing at Formula Student Europe" /></div></figure>
+        <div class="pillar__body">
+          <h3 class="pillar__title">Compete</h3>
+          <p class="pillar__desc">At Formula Student, we present our design and put the car through on-track events alongside other university teams.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =============== NUMBERS — "By numbers" (from M4) =============== -->
+<section class="vnums" id="by-numbers">
+  <div class="vnums__inner">
+    <header class="vsh">
+      <span class="vsh__label">By the numbers</span>
+      <span class="vsh__rule"></span>
+    </header>
+
+    <div class="vnums__grid">
+      <div class="vnums__cell fade-in">
+        <div class="vnums__big"><span class="vnums__v" data-count="100">100</span>+</div>
+        <div class="vnums__label">People in<br/>the team</div>
+      </div>
+      <div class="vnums__cell fade-in" data-delay="1">
+        <div class="vnums__big"><span class="vnums__v" data-count="20">20</span>+</div>
+        <div class="vnums__label">Years of<br/>team history</div>
+      </div>
+      <div class="vnums__cell fade-in" data-delay="2">
+        <div class="vnums__big"><span class="vnums__v" data-count="6">6</span></div>
+        <div class="vnums__label">Subgroups</div>
+      </div>
+      <div class="vnums__cell fade-in" data-delay="3">
+        <div class="vnums__big"><span class="vnums__v" data-count="2">2</span></div>
+        <div class="vnums__label">Competition<br/>classes</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============== HALL OF FAME (from M5, pure-CSS hover swap) =============== -->
+<section class="ahall" id="hall-of-fame">
+  <div class="ahall__inner">
+    <header class="ash">
+      <span class="ash__label">Our cars</span>
+      <span class="ash__rule"></span>
+    </header>
+
+    <div class="ahall__grid">
+      <a href="cars.html#dev20" class="hcar hcar--c1" data-year="2026">
+        <div class="hcar__photo"><img src="dev20.jpg" alt="DeV20" loading="lazy" /></div>
+        <div class="hcar__caption">
+          <span class="hcar__year">2025/26</span>
+          <span class="hcar__name">DeV20</span>
+        </div>
+      </a>
+
+      <a href="cars.html#dev19" class="hcar hcar--c2" data-year="2025">
+        <div class="hcar__photo"><img src="dev19.webp" alt="DeV19" loading="lazy" /></div>
+        <div class="hcar__caption">
+          <span class="hcar__year">2024–25</span>
+          <span class="hcar__name">DeV19</span>
+        </div>
+      </a>
+
+      <a href="cars.html#dev18" class="hcar hcar--c3" data-year="2024">
+        <div class="hcar__photo"><img src="dev18.webp" alt="DeV18" loading="lazy" /></div>
+        <div class="hcar__caption">
+          <span class="hcar__year">2024</span>
+          <span class="hcar__name">DeV18</span>
+        </div>
+      </a>
+
+      <a href="cars.html#dev17" class="hcar hcar--c4" data-year="2023">
+        <div class="hcar__photo"><img src="dev17.webp" alt="DeV17" loading="lazy" /></div>
+        <div class="hcar__caption">
+          <span class="hcar__year">2023</span>
+          <span class="hcar__name">DeV17</span>
+        </div>
+      </a>
+
+      <a href="cars.html#car-archive" class="hcar hcar--archive" data-year="archive">
+        <div class="hcar__base hcar__archive-base">
+          <span class="hcar__archive-plus">+ 16</span>
+        </div>
+        <div class="hcar__hover hcar__archive-hover">
+          <span class="hcar__archive-plus">Explore</span>
+        </div>
+        <div class="hcar__caption">
+          <span class="hcar__year">2004–2020</span>
+          <span class="hcar__name">Archive</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- =============== INSTAGRAM — recent posts carousel =============== -->
+<section class="aig" id="instagram">
+  <div class="aig__inner">
+    <header class="ash">
+      <span class="ash__label">Team highlights</span>
+      <span class="ash__rule"></span>
+      <a href="https://www.instagram.com/kthformulastudent/" target="_blank" rel="noopener" class="ash__link">@kthformulastudent ↗</a>
+    </header>
+    <p class="aig__lede">Selected moments from our team, on and off the track.</p>
+
+    <div class="acarousel acarousel--ig" id="igCarousel" style="--slides-visible: 3;" aria-label="Team highlights from Instagram">
+
+      <div class="acarousel__viewport">
+        <div class="acarousel__track">
+          <a href="https://www.instagram.com/p/De-GDZRDQaL/" target="_blank" rel="noopener" class="acarousel__slide igpost">
+            <span class="igpost__media"><img src="ig-1.png" alt="Instagram post" loading="lazy" /></span>
+            <span class="igpost__body">
+              <span class="igpost__caption">Team update</span>
+              <span class="igpost__meta"><span>@kthformulastudent</span><span class="igpost__arrow">↗</span></span>
+            </span>
+          </a>
+          <a href="https://www.instagram.com/p/DZnhc_kjTfz/" target="_blank" rel="noopener" class="acarousel__slide igpost">
+            <span class="igpost__media"><img src="ig-2.png" alt="Instagram post" loading="lazy" /></span>
+            <span class="igpost__body">
+              <span class="igpost__caption">Thank you to everyone who joined us for the reveal of DeV20, Nyquist.</span>
+              <span class="igpost__meta"><span>@kthformulastudent</span><span class="igpost__arrow">↗</span></span>
+            </span>
+          </a>
+          <a href="https://www.instagram.com/p/DX9yjrPjTst/" target="_blank" rel="noopener" class="acarousel__slide igpost">
+            <span class="igpost__media"><img src="ig-3.png" alt="Instagram post" loading="lazy" /></span>
+            <span class="igpost__body">
+              <span class="igpost__caption">A day outside the workshop</span>
+              <span class="igpost__meta"><span>@kthformulastudent</span><span class="igpost__arrow">↗</span></span>
+            </span>
+          </a>
+          <a href="https://www.instagram.com/p/DXH0N0IjW1w/" target="_blank" rel="noopener" class="acarousel__slide igpost">
+            <span class="igpost__media"><img src="ig-4.png" alt="Instagram post" loading="lazy" /></span>
+            <span class="igpost__body">
+              <span class="igpost__caption">A closer look at the car</span>
+              <span class="igpost__meta"><span>@kthformulastudent</span><span class="igpost__arrow">↗</span></span>
+            </span>
+          </a>
+          <a href="https://www.instagram.com/p/DUd3BLJjdj0/" target="_blank" rel="noopener" class="acarousel__slide igpost">
+            <span class="igpost__media"><img src="ig-5.png" alt="Instagram post" loading="lazy" /></span>
+            <span class="igpost__body">
+              <span class="igpost__caption">Built in Stockholm.</span>
+              <span class="igpost__meta"><span>@kthformulastudent</span><span class="igpost__arrow">↗</span></span>
+            </span>
+          </a>
+          <a href="https://www.instagram.com/p/DSsdSrzjeAS/" target="_blank" rel="noopener" class="acarousel__slide igpost">
+            <span class="igpost__media"><img src="ig-6.png" alt="Instagram post" loading="lazy" /></span>
+            <span class="igpost__body">
+              <span class="igpost__caption">Christmas at KTH</span>
+              <span class="igpost__meta"><span>@kthformulastudent</span><span class="igpost__arrow">↗</span></span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <button type="button" class="acarousel__btn acarousel__btn--prev" aria-label="Previous posts"><span aria-hidden="true">←</span></button>
+      <button type="button" class="acarousel__btn acarousel__btn--next" aria-label="Next posts"><span aria-hidden="true">→</span></button>
+
+      <div class="acarousel__progress" aria-hidden="true"><span class="acarousel__progress-bar"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- =============== PARTNERS (from M5) =============== -->
+<section class="apart" id="partners">
+  <header class="ash">
+    <span class="ash__label">Partners</span>
+    <span class="ash__rule"></span>
+    <a href="partners.html" class="ash__link">All partners →</a>
+  </header>
+
+  <div class="apart__marq">
+    <div class="apart__track">
+      <a href="https://www.sandvik.coromant.com/" target="_blank" rel="noopener noreferrer">Sandvik Coromant</a><i aria-hidden="true">◆</i>
+      <a href="https://www.level21.se/" target="_blank" rel="noopener noreferrer">Level 21 Consulting</a><i aria-hidden="true">◆</i>
+      <a href="https://essiq.se/" target="_blank" rel="noopener noreferrer">ESSIQ</a><i aria-hidden="true">◆</i>
+      <a href="https://www.scania.com/" target="_blank" rel="noopener noreferrer">Scania</a><i aria-hidden="true">◆</i>
+      <a href="https://www.ohlins.com/" target="_blank" rel="noopener noreferrer">Öhlins</a><i aria-hidden="true">◆</i>
+      <a href="https://www.nicomatic.com/" target="_blank" rel="noopener noreferrer">Nicomatic Nordic</a><i aria-hidden="true">◆</i>
+      <a href="https://www.lenovo.com/" target="_blank" rel="noopener noreferrer">Lenovo</a><i aria-hidden="true">◆</i>
+      <a href="https://www.dspace.com/" target="_blank" rel="noopener noreferrer">dSPACE</a><i aria-hidden="true">◆</i>
+      <a href="https://www.ncabgroup.com/" target="_blank" rel="noopener noreferrer">NCAB Group</a><i aria-hidden="true">◆</i>
+      <a href="https://www.amk-motion.com/" target="_blank" rel="noopener noreferrer">AMKmotion</a><i aria-hidden="true">◆</i>
+      <a href="https://vattenskarning.se/" target="_blank" rel="noopener noreferrer">Stockholms vattenskärning</a><i aria-hidden="true">◆</i>
+      <a href="https://www.alumbra.se/" target="_blank" rel="noopener noreferrer">Alumbra</a><i aria-hidden="true">◆</i>
+      <a href="https://www.kth.se/dmms" target="_blank" rel="noopener noreferrer">DMMS</a><i aria-hidden="true">◆</i>
+      <a href="https://www.itrl.kth.se/" target="_blank" rel="noopener noreferrer">ITRL</a><i aria-hidden="true">◆</i>
+      <a href="https://www.kth.se/" target="_blank" rel="noopener noreferrer">KTH Royal Institute</a><i aria-hidden="true">◆</i>
+      <div class="apart__dup" aria-hidden="true">
+        <a href="https://www.sandvik.coromant.com/" tabindex="-1">Sandvik Coromant</a><i>◆</i>
+        <a href="https://www.level21.se/" tabindex="-1">Level 21 Consulting</a><i>◆</i>
+        <a href="https://essiq.se/" tabindex="-1">ESSIQ</a><i>◆</i>
+        <a href="https://www.scania.com/" tabindex="-1">Scania</a><i>◆</i>
+        <a href="https://www.ohlins.com/" tabindex="-1">Öhlins</a><i>◆</i>
+        <a href="https://www.nicomatic.com/" tabindex="-1">Nicomatic Nordic</a><i>◆</i>
+        <a href="https://www.lenovo.com/" tabindex="-1">Lenovo</a><i>◆</i>
+        <a href="https://www.dspace.com/" tabindex="-1">dSPACE</a><i>◆</i>
+        <a href="https://www.ncabgroup.com/" tabindex="-1">NCAB Group</a><i>◆</i>
+        <a href="https://www.amk-motion.com/" tabindex="-1">AMKmotion</a><i>◆</i>
+        <a href="https://vattenskarning.se/" tabindex="-1">Stockholms vattenskärning</a><i>◆</i>
+        <a href="https://www.alumbra.se/" tabindex="-1">Alumbra</a><i>◆</i>
+        <a href="https://www.kth.se/dmms" tabindex="-1">DMMS</a><i>◆</i>
+        <a href="https://www.itrl.kth.se/" tabindex="-1">ITRL</a><i>◆</i>
+        <a href="https://www.kth.se/" tabindex="-1">KTH Royal Institute</a><i>◆</i>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =============== FOOTER =============== -->
+<footer class="afooter">
+  <div class="afooter__inner">
+    <div class="afooter__cta">
+      <div>
+        <h2 class="afooter__title">Get in<br/><em>touch.</em></h2>
+      </div>
+      <div class="afooter__actions">
+        <a href="mailto:info@kthformulastudent.se" class="abtn abtn--amber abtn--xl">
+          <span>info@kthformulastudent.se</span><span class="abtn__arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="afooter__grid">
+      <div class="afooter__col afooter__col--brand">
+        <div class="afooter__brand">KTH Formula Student</div>
+        <p class="afooter__tag">A student-led engineering team at KTH Royal Institute of Technology.</p>
+      </div>
+      <div class="afooter__col">
+        <div class="afooter__label">Explore</div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="cars.html">Cars</a>
+        <a href="team.html">Team</a>
+        <a href="partners.html">Partners</a>
+        <a href="join.html">Join</a>
+      </div>
+      <div class="afooter__col">
+        <div class="afooter__label">Visit</div>
+        <div>Brinellvägen 28</div>
+        <div>114 28 Stockholm</div>
+        <div>Sweden</div>
+        <a href="https://maps.google.com/?q=Brinellv%C3%A4gen+28+Stockholm" target="_blank" rel="noopener">Open in maps ↗</a>
+      </div>
+      <div class="afooter__col">
+        <div class="afooter__label">Elsewhere</div>
+        <a href="https://www.instagram.com/kthformulastudent/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.linkedin.com/company/kth-formula-student/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://www.youtube.com/@kthformulastudent" target="_blank" rel="noopener">YouTube ↗</a>
+      </div>
+    </div>
+
+    <div class="afooter__base">
+      <span>© 2026 KTH Formula Student · Nonprofit · Student-run</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

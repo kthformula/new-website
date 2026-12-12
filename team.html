@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Team · KTH Formula Student</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="team">
+
+<!-- =============== NAV =============== -->
+<header class="anav" id="anav">
+  <a href="index.html" class="anav__brand">
+    <img class="anav__brand-logo" src="assets/logos/kth-formula-student-new.png" width="1180" height="454" alt="KTH Formula Student" />
+  </a>
+  <nav class="anav__links" id="anavLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="cars.html">Cars</a>
+    <a href="team.html" class="is-current" aria-current="page">Team</a>
+    <a href="partners.html">Partners</a>
+    <a href="join.html">Join</a>
+  </nav>
+  <div class="anav__actions">
+    <button class="anav__toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="anavLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- =============== HERO (team photo background) =============== -->
+<section class="ahero ahero--team" id="ahero">
+  <div class="ahero__aurora" aria-hidden="true">
+    <div class="ahero__blob ahero__blob--1"></div>
+    <div class="ahero__blob ahero__blob--2"></div>
+    <div class="ahero__blob ahero__blob--3"></div>
+  </div>
+  <div class="ahero__grid" aria-hidden="true"></div>
+  <div class="ahero__noise" aria-hidden="true"></div>
+
+  <div class="ahero__over">
+    <h1 class="ahero__title fade-in" data-delay="1">
+      <span>Meet</span>
+      <span class="serif">the team</span>
+    </h1>
+  </div>
+
+  <div class="ahero__scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <span class="ahero__scroll-line"></span>
+  </div>
+</section>
+
+<!-- =============== CAPTAIN FEATURE =============== -->
+<section class="acaptain">
+  <div class="acaptain__inner">
+    <header class="ash">
+      <h2 class="ash__label">Team captains</h2>
+      <span class="ash__rule"></span>
+    </header>
+    <div class="acaptain__grid">
+      <article class="acaptain__card fade-in">
+        <div class="acaptain__portrait" aria-hidden="true">
+          <span class="acaptain__initials">GC</span>
+        </div>
+        <div class="acaptain__body">
+          <div class="acaptain__role">Team Captain</div>
+          <h3 class="acaptain__name">Gustav Cronvall</h3>
+        </div>
+      </article>
+      <article class="acaptain__card fade-in">
+        <div class="acaptain__portrait" aria-hidden="true">
+          <span class="acaptain__initials">FF</span>
+        </div>
+        <div class="acaptain__body">
+          <div class="acaptain__role">Team Captain</div>
+          <h3 class="acaptain__name">Fabian Fuciu</h3>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =============== STICKY TEAM NAV =============== -->
+<nav class="ateamnav" id="ateamnav" aria-label="Jump to team">
+  <div class="ateamnav__inner">
+    <a href="#t-management" class="ateamnav__chip is-active">Management</a>
+    <a href="#t-aero" class="ateamnav__chip">Aerodynamics &amp; Composites</a>
+    <a href="#t-biz" class="ateamnav__chip">Business &amp; Marketing</a>
+    <a href="#t-driverless" class="ateamnav__chip">Driverless</a>
+    <a href="#t-mech" class="ateamnav__chip">Mechanical Design</a>
+    <a href="#t-power" class="ateamnav__chip">Powertrain &amp; Electronics</a>
+    <a href="#t-vd" class="ateamnav__chip">Vehicle Dynamics</a>
+  </div>
+</nav>
+
+<!-- =============== SUBGROUPS =============== -->
+<section class="adirs">
+  <div class="adirs__inner">
+    <header class="ash">
+      <h2 class="ash__label">Our subgroups</h2>
+      <span class="ash__rule"></span>
+    </header>
+
+    <div class="adirs__stack">
+
+      <!-- The official roster has no season label. Its listing keeps captains in Management. -->
+      <article id="t-management" class="adir">
+        <header class="adir__head">
+          <div class="adir__title">
+            <h3>Management</h3>
+          </div>
+          <div class="adir__count"><b>11</b><span>Members</span></div>
+        </header>
+        <div class="amem-grid">
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">GC</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Gustav Cronvall</span>
+              <span class="amem__role">Team Captain</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">FF</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Fabian Fuciu</span>
+              <span class="amem__role">Team Captain</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">RJ</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Rocky Holmgren Johansson</span>
+              <span class="amem__role">Head of Aerodynamics &amp; Composites</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">YD</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Yasin Talha Durukan</span>
+              <span class="amem__role">Head of Aerodynamics &amp; Composites</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">CL</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Christian Ljungberg</span>
+              <span class="amem__role">Head of Business &amp; Marketing</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">WR</span></span>
+            <div class="amem__body">
+              <span class="amem__name">William Routledge</span>
+              <span class="amem__role">Head of Business &amp; Marketing</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AE</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Albin Eriksson</span>
+              <span class="amem__role">Head of Driverless</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">ST</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Stephan Trapp</span>
+              <span class="amem__role">Head of Mechanical Design</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AB</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Aissa Bouzaied</span>
+              <span class="amem__role">Head of Powertrain &amp; Electronics</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Axel Rudehill Sundell</span>
+              <span class="amem__role">Head of Powertrain &amp; Electronics</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">LA</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Leo Almqvist</span>
+              <span class="amem__role">Head of Vehicle Dynamics</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="t-aero" class="adir">
+        <header class="adir__head">
+          <div class="adir__title">
+            <h3>Aerodynamics &amp; Composites</h3>
+          </div>
+          <div class="adir__count"><b>18</b><span>Members</span></div>
+        </header>
+        <div class="amem-grid">
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">FW</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Felix Wallberg</span>
+              <span class="amem__role">Monocoque</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">KH</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Kerstin Hillebäck</span>
+              <span class="amem__role">Monocoque</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AO</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Anton Oldmark</span>
+              <span class="amem__role">CFD</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">KS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Kushal Shetty</span>
+              <span class="amem__role">CFD</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">LB</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Ludvig Brisenfeldt</span>
+              <span class="amem__role">CFD</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AV</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Archit Vanikar</span>
+              <span class="amem__role">Cooling</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">EL</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Eric Liljedahl</span>
+              <span class="amem__role">Cooling</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">PV</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Parvez Vafai</span>
+              <span class="amem__role">Cooling</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">MH</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Mingus Hokkanen</span>
+              <span class="amem__role">FEA</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">DA</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Darin Ali</span>
+              <span class="amem__role">Front Wing</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">GV</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Gustas Verksnys</span>
+              <span class="amem__role">Front Wing</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">TK</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Teodor Karshikoff</span>
+              <span class="amem__role">Front Wing</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">DB</span></span>
+            <div class="amem__body">
+              <span class="amem__name">David Baydono</span>
+              <span class="amem__role">Rear Wing</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">OD</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Oscar Dahlin</span>
+              <span class="amem__role">Rear Wing</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">SE</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Sebastian Werner Eriksson</span>
+              <span class="amem__role">Rear Wing</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AL</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Anton Lasmarias</span>
+              <span class="amem__role">Side Structure</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AE</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Alexander Edenholm</span>
+              <span class="amem__role">Rims</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">OA</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Oskar Albinsson</span>
+              <span class="amem__role">Side Structure</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="t-biz" class="adir">
+        <header class="adir__head">
+          <div class="adir__title">
+            <h3>Business &amp; Marketing</h3>
+          </div>
+          <div class="adir__count"><b>11</b><span>Members</span></div>
+        </header>
+        <div class="amem-grid">
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">FS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Frank Sienkiewicz</span>
+              <span class="amem__role">Business Plan Presentation</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AK</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Augustus Kilman</span>
+              <span class="amem__role">Business Relations</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">JA</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Julia Alsterstål</span>
+              <span class="amem__role">Business Relations</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">RF</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Robert Fan</span>
+              <span class="amem__role">Business Relations</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">SJ</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Sofia Johansson</span>
+              <span class="amem__role">Business Relations</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AK</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Aditya Kunchoor</span>
+              <span class="amem__role">Cost Report</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">GA</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Giovanni Amodio</span>
+              <span class="amem__role">Cost Report</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">EE</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Elias Engelholm</span>
+              <span class="amem__role">Graphical Design</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">LN</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Lukas Noel</span>
+              <span class="amem__role">Media Creator</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">SS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Shengkai Sun</span>
+              <span class="amem__role">Media Creator</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">EL</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Esther Laurent</span>
+              <span class="amem__role">Media Manager</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="t-driverless" class="adir">
+        <header class="adir__head">
+          <div class="adir__title">
+            <h3>Driverless</h3>
+          </div>
+          <div class="adir__count"><b>9</b><span>Members</span></div>
+        </header>
+        <div class="amem-grid">
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AO</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Adam Olsson</span>
+              <span class="amem__role">General</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AL</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Albin Larnefeldt</span>
+              <span class="amem__role">General</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">CJ</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Casper Johansson</span>
+              <span class="amem__role">General</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">GÅ</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Gabriell Åhlin</span>
+              <span class="amem__role">Navigation</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">IS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Isabella Matevska Stier</span>
+              <span class="amem__role">Navigation</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">OT</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Olle Thomsen</span>
+              <span class="amem__role">Navigation</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">MÖ</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Marcus Öberg</span>
+              <span class="amem__role">SLAM</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">CC</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Christian Mallqui Castro</span>
+              <span class="amem__role">State Estimation</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">FF</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Filippo Di Fiore</span>
+              <span class="amem__role">State Estimation</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="t-mech" class="adir">
+        <header class="adir__head">
+          <div class="adir__title">
+            <h3>Mechanical Design</h3>
+          </div>
+          <div class="adir__count"><b>11</b><span>Members</span></div>
+        </header>
+        <div class="amem-grid">
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AE</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Alfred Ek</span>
+              <span class="amem__role">Uprights</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">ET</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Ernst Tillenius</span>
+              <span class="amem__role">Brakes</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">NW</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Neo van der Wijngaart</span>
+              <span class="amem__role">Brakes</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">ZM</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Zein-Alabedin Mehawes</span>
+              <span class="amem__role">Cooling</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">HS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Hampus Söderkvist</span>
+              <span class="amem__role">Suspension</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">SA</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Samuel Andersson</span>
+              <span class="amem__role">General</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">LB</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Leander Bäck</span>
+              <span class="amem__role">Suspension</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">TS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Teodor Salwén</span>
+              <span class="amem__role">Steering</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">WK</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Wille Kauppinen</span>
+              <span class="amem__role">Steering</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AC</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Anton Cederborg</span>
+              <span class="amem__role">Steering Wheel</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">FW</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Felix Wagner</span>
+              <span class="amem__role">Uprights</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="t-power" class="adir">
+        <header class="adir__head">
+          <div class="adir__title">
+            <h3>Powertrain &amp; Electronics</h3>
+          </div>
+          <div class="adir__count"><b>17</b><span>Members</span></div>
+        </header>
+        <div class="amem-grid">
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">DS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Daniel Say</span>
+              <span class="amem__role">Control Modelling &amp; Implementation</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">WS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">William Stenberg</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">KS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Kristaps Stumps</span>
+              <span class="amem__role">Embedded Electronics Architecture</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AB</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Anandh Balasubramani</span>
+              <span class="amem__role">HV Architecture</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">JY</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Jing Yang</span>
+              <span class="amem__role">HV Architecture</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">JL</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Julien Lavallee</span>
+              <span class="amem__role">HV Electronics</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">MH</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Mårten Hammarström</span>
+              <span class="amem__role">HV Electronics</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">FS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Filip Söderberg</span>
+              <span class="amem__role">Inverter</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">GJ</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Gustaf Jakobsson</span>
+              <span class="amem__role">Inverter</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">EK</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Emil Karlsson</span>
+              <span class="amem__role">Inverter LV Electronics</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Ainesh Shailendra</span>
+              <span class="amem__role">LV Electronics</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">CZ</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Charles Keyuan Zhang</span>
+              <span class="amem__role">LV Electronics</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">HL</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Hugo Lundgren</span>
+              <span class="amem__role">LV Electronics</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">JS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Jacob Sundqvist</span>
+              <span class="amem__role">LV Electronics</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">RY</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Rizqi Cahyo Yuwono</span>
+              <span class="amem__role">LV Electronics</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">SC</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Santiago Jacome Ceniceros</span>
+              <span class="amem__role">LV Electronics</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">VK</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Viktor Khmaruk</span>
+              <span class="amem__role">LV Electronics</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="t-vd" class="adir">
+        <header class="adir__head">
+          <div class="adir__title">
+            <h3>Vehicle Dynamics</h3>
+          </div>
+          <div class="adir__count"><b>14</b><span>Members</span></div>
+        </header>
+        <div class="amem-grid">
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">FW</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Florian Wiesinger</span>
+              <span class="amem__role">Control Systems</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">TB</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Tommaso Baggio</span>
+              <span class="amem__role">Control Systems</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">VM</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Vaishag Muralidharan</span>
+              <span class="amem__role">Control Systems</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">KM</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Krishna Murugadoss</span>
+              <span class="amem__role">Data Analysis</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">MM</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Marcus Colleen Mårtensson</span>
+              <span class="amem__role">Ergonomics</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">VN</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Victor Nordin</span>
+              <span class="amem__role">Ergonomics</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">JS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Jonas Schatzer</span>
+              <span class="amem__role">Simulations</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">SR</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Sharath Prasanna Rajkumar</span>
+              <span class="amem__role">Suspension</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">YS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Yuvashri Shanmugasundaram</span>
+              <span class="amem__role">Suspension</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">ÅS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Åke Stener</span>
+              <span class="amem__role">Suspension</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">AA</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Ashwin Kumar Ananthan</span>
+              <span class="amem__role">Testing &amp; Track</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">EV</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Emma Vastenberg</span>
+              <span class="amem__role">Testing &amp; Track</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">MS</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Manav Shiv</span>
+              <span class="amem__role">Testing &amp; Track</span>
+            </div>
+          </div>
+          <div class="amem">
+            <span class="amem__portrait" aria-hidden="true"><span class="amem__initials">DP</span></span>
+            <div class="amem__body">
+              <span class="amem__name">Daniel Padban</span>
+              <span class="amem__role">Tire Grip &amp; Analysis</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =============== FOOTER =============== -->
+<footer class="afooter">
+  <div class="afooter__inner">
+    <div class="afooter__cta">
+      <div>
+        <h2 class="afooter__title">Get in<br/><em>touch.</em></h2>
+      </div>
+      <div class="afooter__actions">
+        <a href="mailto:info@kthformulastudent.se" class="abtn abtn--amber abtn--xl">
+          <span>info@kthformulastudent.se</span><span class="abtn__arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="afooter__grid">
+      <div class="afooter__col afooter__col--brand">
+        <div class="afooter__brand">KTH Formula Student</div>
+        <p class="afooter__tag">A student-led engineering team at KTH Royal Institute of Technology.</p>
+      </div>
+      <div class="afooter__col">
+        <div class="afooter__label">Explore</div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="cars.html">Cars</a>
+        <a href="team.html">Team</a>
+        <a href="partners.html">Partners</a>
+        <a href="join.html">Join</a>
+      </div>
+      <div class="afooter__col">
+        <div class="afooter__label">Visit</div>
+        <div>Brinellvägen 28</div>
+        <div>114 28 Stockholm</div>
+        <div>Sweden</div>
+        <a href="https://maps.google.com/?q=Brinellv%C3%A4gen+28+Stockholm" target="_blank" rel="noopener">Open in maps ↗</a>
+      </div>
+      <div class="afooter__col">
+        <div class="afooter__label">Elsewhere</div>
+        <a href="https://www.instagram.com/kthformulastudent/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.linkedin.com/company/kth-formula-student/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://www.youtube.com/@kthformulastudent" target="_blank" rel="noopener">YouTube ↗</a>
+      </div>
+    </div>
+
+    <div class="afooter__base">
+      <span>© 2026 KTH Formula Student · Nonprofit · Student-run</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

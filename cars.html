@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cars · KTH Formula Student</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="cars">
+
+<!-- =============== NAV =============== -->
+<header class="anav" id="anav">
+  <a href="index.html" class="anav__brand">
+    <img class="anav__brand-logo" src="assets/logos/kth-formula-student-new.png" width="1180" height="454" alt="KTH Formula Student" />
+  </a>
+  <nav class="anav__links" id="anavLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="cars.html" class="is-current" aria-current="page">Cars</a>
+    <a href="team.html">Team</a>
+    <a href="partners.html">Partners</a>
+    <a href="join.html">Join</a>
+  </nav>
+  <div class="anav__actions">
+    <button class="anav__toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="anavLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- =============== HERO =============== -->
+<section class="ahero" id="ahero" data-hero-photo="cars-page-photo.jpeg">
+  <div class="ahero__aurora" aria-hidden="true">
+    <div class="ahero__blob ahero__blob--1"></div>
+    <div class="ahero__blob ahero__blob--2"></div>
+    <div class="ahero__blob ahero__blob--3"></div>
+  </div>
+  <div class="ahero__grid" aria-hidden="true"></div>
+  <div class="ahero__noise" aria-hidden="true"></div>
+
+  <div class="ahero__over">
+    <h1 class="ahero__title fade-in" data-delay="1">
+      <span>Our</span>
+      <span class="serif">cars</span>
+    </h1>
+  </div>
+
+  <div class="ahero__scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <span class="ahero__scroll-line"></span>
+  </div>
+</section>
+
+<!-- =============== FEATURE CAR =============== -->
+<section class="carfeature" id="dev20">
+  <div class="carfeature__inner">
+    <header class="ash">
+      <span class="ash__label">Featured car</span>
+      <span class="ash__rule"></span>
+    </header>
+
+    <div class="carfeature__card fade-in">
+      <div class="carfeature__photo" aria-hidden="true" data-car-photo="dev20.jpg">
+        <!-- Photo to be supplied by the team. -->
+        <span>Photo · 2025/2026 · DeV20</span>
+      </div>
+      <div class="carfeature__body">
+        <span class="carfeature__year">2025/2026</span>
+        <h2 class="carfeature__name">DeV20 <span class="carfeature__alias">· Nyquist</span></h2>
+
+        <div class="carfeature__section">
+          <span class="carfeature__sublabel">Overview</span>
+          <p>Nyquist (DeV20) is the team’s newest car, introduced for the 2025/2026 season.</p>
+        </div>
+
+        <div class="carfeature__section">
+          <span class="carfeature__sublabel">Design and development</span>
+          <p>DeV20 introduces a new in-wheel gearbox, developed from a master’s thesis project and sized to work with smaller tyres. The design is 50% lighter than its predecessor.</p>
+        </div>
+
+        <div class="carfeature__section">
+          <span class="carfeature__sublabel">Technical specifications</span>
+          <dl class="carfeature__specs">
+            <div><dt>Weight</dt><dd>221 kg</dd></div>
+            <div><dt>Power</dt><dd>107 hp</dd></div>
+            <div><dt>Acceleration (0–100 km/h)</dt><dd>3.5 s</dd></div>
+            <div><dt>Torque</dt><dd>1,134 Nm</dd></div>
+            <div><dt>Powertrain</dt><dd>4WD</dd></div>
+            <div><dt>Top speed</dt><dd>120 km/h</dd></div>
+            <div><dt>Accumulator voltage</dt><dd>530 V</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============== ARCHIVE =============== -->
+<section class="carlist" id="car-archive">
+  <div class="carlist__inner">
+    <header class="ash">
+      <span class="ash__label">The archive</span>
+      <span class="ash__rule"></span>
+    </header>
+
+    <div class="carlist__grid">
+      <article class="carcard" id="dev19">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev19.webp"><span>Photo · 2024–2025</span></div>
+        <div class="carcard__body"><span class="carcard__year">2024–2025</span><span class="carcard__name">DeV19 · Brinell</span></div>
+      </article>
+      <article class="carcard" id="dev18">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev18.webp"><span>Photo · 2023–2024</span></div>
+        <div class="carcard__body"><span class="carcard__year">2023–2024</span><span class="carcard__name">DeV18</span></div>
+      </article>
+      <article class="carcard" id="dev17">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev17.webp"><span>Photo · 2021–2023</span></div>
+        <div class="carcard__body"><span class="carcard__year">2021–2023</span><span class="carcard__name">DeV17</span></div>
+      </article>
+      <article class="carcard" id="dev16">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev16.webp"><span>Photo · 2019–2020</span></div>
+        <div class="carcard__body"><span class="carcard__year">2019–2020</span><span class="carcard__name">DeV16</span></div>
+      </article>
+      <article class="carcard" id="ev15">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev15.webp"><span>Photo · 2018–2019</span></div>
+        <div class="carcard__body"><span class="carcard__year">2018–2019</span><span class="carcard__name">Ev15</span></div>
+      </article>
+      <article class="carcard" id="ev14">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev14.webp"><span>Photo · 2017–2018</span></div>
+        <div class="carcard__body"><span class="carcard__year">2017–2018</span><span class="carcard__name">Ev14</span></div>
+      </article>
+      <article class="carcard" id="ev13">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev13.webp"><span>Photo · 2016–2017</span></div>
+        <div class="carcard__body"><span class="carcard__year">2016–2017</span><span class="carcard__name">Ev13</span></div>
+      </article>
+      <article class="carcard" id="ev12">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev12.webp"><span>Photo · 2015–2016</span></div>
+        <div class="carcard__body"><span class="carcard__year">2015–2016</span><span class="carcard__name">Ev12</span></div>
+      </article>
+      <article class="carcard" id="ev11">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev11.webp"><span>Photo · 2014–2015</span></div>
+        <div class="carcard__body"><span class="carcard__year">2014–2015</span><span class="carcard__name">Ev11</span></div>
+      </article>
+      <article class="carcard" id="r10e">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev10.webp"><span>Photo · 2013–2014</span></div>
+        <div class="carcard__body"><span class="carcard__year">2013–2014</span><span class="carcard__name">R10e</span></div>
+      </article>
+      <article class="carcard" id="r9e">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev9.webp"><span>Photo · 2012–2013</span></div>
+        <div class="carcard__body"><span class="carcard__year">2012–2013</span><span class="carcard__name">R9e</span></div>
+      </article>
+      <article class="carcard" id="r8e">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev8.webp"><span>Photo · 2011–2012</span></div>
+        <div class="carcard__body"><span class="carcard__year">2011–2012</span><span class="carcard__name">R8e</span></div>
+      </article>
+      <article class="carcard" id="r7e">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev7.webp"><span>Photo · 2010–2011</span></div>
+        <div class="carcard__body"><span class="carcard__year">2010–2011</span><span class="carcard__name">R7e</span></div>
+      </article>
+      <article class="carcard" id="r6">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev6.webp"><span>Photo · 2009–2010</span></div>
+        <div class="carcard__body"><span class="carcard__year">2009–2010</span><span class="carcard__name">R6</span></div>
+      </article>
+      <article class="carcard" id="r5">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev5.webp"><span>Photo · 2008–2009</span></div>
+        <div class="carcard__body"><span class="carcard__year">2008–2009</span><span class="carcard__name">R5</span></div>
+      </article>
+      <article class="carcard" id="r4">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev4.webp"><span>Photo · 2007–2008</span></div>
+        <div class="carcard__body"><span class="carcard__year">2007–2008</span><span class="carcard__name">R4</span></div>
+      </article>
+      <article class="carcard" id="r3">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev3.webp"><span>Photo · 2006–2007</span></div>
+        <div class="carcard__body"><span class="carcard__year">2006–2007</span><span class="carcard__name">R3</span></div>
+      </article>
+      <article class="carcard" id="r2">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev2.webp"><span>Photo · 2005–2006</span></div>
+        <div class="carcard__body"><span class="carcard__year">2005–2006</span><span class="carcard__name">R2</span></div>
+      </article>
+      <article class="carcard" id="r1">
+        <div class="carcard__photo" aria-hidden="true" data-car-photo="dev1.webp"><span>Photo · 2004–2005</span></div>
+        <div class="carcard__body"><span class="carcard__year">2004–2005</span><span class="carcard__name">R1</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =============== FOOTER =============== -->
+<footer class="afooter">
+  <div class="afooter__inner">
+    <div class="afooter__cta">
+      <div>
+        <h2 class="afooter__title">Get in<br/><em>touch.</em></h2>
+      </div>
+      <div class="afooter__actions">
+        <a href="mailto:info@kthformulastudent.se" class="abtn abtn--amber abtn--xl">
+          <span>info@kthformulastudent.se</span><span class="abtn__arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="afooter__grid">
+      <div class="afooter__col afooter__col--brand">
+        <div class="afooter__brand">KTH Formula Student</div>
+        <p class="afooter__tag">A student-led engineering team at KTH Royal Institute of Technology.</p>
+      </div>
+      <div class="afooter__col">
+        <div class="afooter__label">Explore</div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="cars.html">Cars</a>
+        <a href="team.html">Team</a>
+        <a href="partners.html">Partners</a>
+        <a href="join.html">Join</a>
+      </div>
+      <div class="afooter__col">
+        <div class="afooter__label">Visit</div>
+        <div>Brinellvägen 28</div>
+        <div>114 28 Stockholm</div>
+        <div>Sweden</div>
+        <a href="https://maps.google.com/?q=Brinellv%C3%A4gen+28+Stockholm" target="_blank" rel="noopener">Open in maps ↗</a>
+      </div>
+      <div class="afooter__col">
+        <div class="afooter__label">Elsewhere</div>
+        <a href="https://www.instagram.com/kthformulastudent/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.linkedin.com/company/kth-formula-student/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://www.youtube.com/@kthformulastudent" target="_blank" rel="noopener">YouTube ↗</a>
+      </div>
+    </div>
+
+    <div class="afooter__base">
+      <span>© 2026 KTH Formula Student · Nonprofit · Student-run</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
