@@ -9,6 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="../styles.css" />
 <link rel="stylesheet" href="articles.css" />
+<link rel="stylesheet" href="partner-stories/full-story.css" />
 </head>
 <body data-page="article">
 
@@ -33,23 +34,31 @@
 </header>
 
 <main>
-  <article class="story-article" aria-labelledby="article-title">
+  <article class="story-article story-article--brand" aria-labelledby="article-title">
+    <a class="story-article__return" href="../partners.html#story-title-ati"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Back to Partners</a>
     <header class="story-article__header">
-      <a class="article-link" href="../partners.html#partner-stories"><span aria-hidden="true">←</span> Back to Partners</a>
-      <p class="article-meta">
-        <span>Partner article</span>
-        <time datetime="2025-05-19">19 May 2025</time>
-      </p>
-      <h1 id="article-title">ATI Accurate Technologies: Enhancing Vehicle Diagnostics with CANLab</h1>
-      <p class="story-article__byline">Original article by Viktor Berlin</p>
+      <div>
+        <p class="story-article__category">Partner article</p>
+        <h1 id="article-title">ATI Accurate Technologies: <em>Enhancing Vehicle Diagnostics with CANLab</em></h1>
+        <p class="story-article__byline"><span>By <strong>Viktor Berlin</strong></span><time datetime="2025-05-19">19 May 2025</time></p>
+      </div>
+      <img class="story-article__image" width="2000" height="1333" alt="ATI Accurate Technologies" fetchpriority="high" src="partner-stories/ati-accurate-technologies-cover.png">
     </header>
-
-    <div class="story-article__copy">
-      <p>Accurate Technologies Inc. (ATI) is a globally recognized developer of automotive measurement, calibration, and diagnostics software. As a long-time partner of the team, ATI provides six licenses for its CANLab software, which is used to monitor and debug the car's Controller Area Network (CAN) system, the shared connection that lets motors, sensors, and other electronic parts communicate without a mass of separate wiring.</p>
-      <p>CANLab is a network analysis tool built for CAN, CAN FD, and LIN bus networks. It gives real-time access to network activity, letting the team view, send, receive, and analyze data on the CAN bus. Since checking CAN communication is usually one of the first steps in diagnosing a car issue, CANLab makes that process considerably faster. Messages on the bus can be viewed instantly and sorted or filtered by ID, name, or signal content, helping the team spot errors or missing and incorrect signals and narrow down whether a problem traces back to a sensor, an ECU, or wiring.</p>
-      <p>Beyond monitoring, CANLab lets the team send test messages onto the network to simulate sensor outputs, unlock gateways, or check how components respond to specific inputs, without needing the full car running. Custom messages can be grouped into sequences, and triggers can automate test scenarios. The software's Trace window offers a detailed, filterable view of bus traffic in fixed or scrolling mode, while built-in dials, gauges, and strip charts visualize signal behavior in real time so trends and anomalies are easier to spot during test sessions.</p>
-      <p>CANLab also supports a wide range of CAN and LIN hardware interfaces and industry-standard database and log file formats, making it straightforward to integrate into the team's existing setup. Thanks to ATI's support, the team can test, debug, and validate the car's systems with more confidence at every stage of development.</p>
-      <p class="story-article__source"><a href="https://kthformulastudent.se/partner-article/ati-accurate-technologies-enhancing-vehicle-diagnostics-with-canlab/">Read the original article</a></p>
+    <div class="story-article__reading">
+      <div class="story-article__copy">
+        <p>Accurate Technologies Inc. (ATI) is a globally recognized leader in automotive development tools, specializing in measurement, calibration, and diagnostics software. They’ve been a long-time partner of ours, providing us with six licenses for their CANLab software. This tool plays a vital role in helping us monitor and debug the Controller Area Network (CAN) system in our car. What is a Controller Area Network? A Controller Area Network (CAN) is a system that lets all the electronic parts in a car, like the motors, sensors, and lights, communicate with each other over a shared connection. Each part (called a control unit) can send and receive messages, so they work together smoothly without needing a ton of separate wires. This setup makes the car more efficient, easier to manage, and better at handling complex tasks like safety systems and engine control.</p>
+        <p>CANLab is a comprehensive network analysis tool designed for working with CAN, CAN FD, and LIN bus networks. It offers real-time access to network activity, enabling us to view, send, receive, and analyze data on the CAN bus with precision and ease. One of the first steps in diagnosing any issue on the car is checking CAN communication, and CANLab makes this process significantly more efficient and effective.</p>
+        <figure class="story-figure" style="--max-photo: 736px"><img class="story-article__inline-photo" width="1024" height="683" alt="An open laptop displaying diagnostic data beside a white racing helmet." loading="lazy" decoding="async" src="partner-stories/ati-accurate-technologies-01.jpg"></figure>
+        <p>The software allows us to instantly view all messages being transmitted on the bus, making it easy to detect errors or identify missing or incorrect signals, thus allowing us to narrow down the source of a problem a lot quicker, no matter if it’s related to a sensor, ECU, or wiring issue. One standout feature is the ability to sort and filter messages by ID, name, or signal content. This means we can easily locate the specific message we’re looking for, saving valuable troubleshooting time.</p>
+        <p>Beyond monitoring, CANLab gives us the ability to send test messages directly onto the network. We can simulate sensor outputs, unlock gateways, or test how various components respond to specific inputs—all without needing the full car system running. Custom messages can be grouped and sent as sequences, and triggers can be set up to automate testing scenarios.</p>
+        <p>The Trace window in CANLab offers a flexible and detailed view of bus traffic. Whether in fixed or scrolling mode, we can expand signal values and apply various filters and highlights to refine the display and focus on what matters most during diagnostics.</p>
+        <figure class="story-figure" style="--max-photo: 736px"><img class="story-article__inline-photo" width="1024" height="683" alt="Two team members working with laptops, cables and a helmet at an outdoor test station." loading="lazy" decoding="async" src="partner-stories/ati-accurate-technologies-02.jpg"></figure>
+        <p>On the visualization side, CANLab also includes dials, gauges, and strip charts to graphically display signal behavior in real time. These tools give us a clear understanding of how different values are changing, making it easier to spot trends and anomalies. This is especially helpful during test sessions, where quick insights can lead to faster decision-making.</p>
+        <p>Compatibility is also a major advantage. CANLab supports a wide range of CAN and LIN hardware interfaces and works with industry-standard database and log file formats. This makes it highly versatile and easy to integrate into our existing setup.</p>
+        <p>ATI’s CANLab is an indispensable tool for our team. It helps us understand what’s happening on the car’s communication network at all times, and it gives us the tools we need to test, debug, and validate our systems effectively. Thanks to ATI, we’re able to approach each stage of our vehicle development process with greater confidence and technical insight.</p>
+        <p>To learn more about Accurate Technologies Inc., visit<a href="https://www.accuratetechnologies.com/" target="_blank" rel="noopener noreferrer"> https://www.accuratetechnologies.com/</a>.</p>
+      </div>
+      <footer class="story-article__end"><a class="story-article__return" href="../partners.html#story-title-ati"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Back to Partners</a></footer>
     </div>
   </article>
 </main>
