@@ -1,0 +1,4 @@
+/* Full partner articles. Loaded only on the 13 story pages, after articles.css. */
+.story-article {
+  max-width: 1440px;
+}
