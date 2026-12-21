@@ -5021,3 +5021,80 @@ div.amem:hover .amem__portrait::after { opacity: 0; }
   .ahero--team::before,
   .ahero--team .ahero__blob { animation: none; }
 }
+
+/* The announcement scrolls with the page below the site's fixed navigation. */
+main:has(> .appeal:not([hidden])) { padding-top: 77px; }
+.appeal {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  color:var(--navy);
+  background:var(--amber);
+}
+.appeal::before {
+  position:absolute;
+  content:"";
+  z-index:-1;
+  inset:0 -5% 0 auto;
+  width:31%;
+  transform:skewX(-19deg);
+  background:conic-gradient(var(--navy) 25%,transparent 0 50%,var(--navy) 0 75%,transparent 0) 0 0/44px 44px;
+  opacity:.085;
+  mask-image:linear-gradient(to right,transparent,#000);
+}
+.appeal__inner {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:22px;
+  min-height:46px;
+  padding:10px 72px;
+}
+.appeal h2 { font:700 15px/1.2 var(--display); letter-spacing:-.01em; }
+.appeal__donate {
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  white-space:nowrap;
+  font:700 13px/1.25 var(--sans);
+  text-decoration:underline;
+  text-underline-offset:3px;
+  min-height:26px;
+}
+.appeal__donate:hover { text-decoration-thickness:2px; }
+.appeal__donate:focus-visible { outline-color:var(--navy); }
+.appeal__close {
+  position:absolute;
+  inset:50% 24px auto auto;
+  transform:translateY(-50%);
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  border-radius:50%;
+}
+.appeal__close:hover { background:#02183c12; }
+.appeal__close:focus-visible { outline:2px solid var(--navy); outline-offset:-4px; }
+@media(min-width:1001px) {
+  .appeal:not([hidden]) + .hero {
+    min-height:max(510px,calc(100svh - 77px - var(--appeal-height,46px)));
+    padding-top:clamp(50px,7vh,90px);
+    padding-bottom:clamp(60px,9vh,110px);
+  }
+}
+@media(max-width:1000px) {
+  main:has(> .appeal:not([hidden])) { padding-top:71px; }
+  .appeal:not([hidden]) + .hero { padding-top:0; }
+  .appeal__close { right:6px; }
+}
+@media(max-width:700px) {
+  .appeal::before { width:42%;background-size:36px 36px; }
+  .appeal__inner {
+    flex-direction:column;
+    align-items:flex-start;
+    gap:2px;
+    padding:11px 50px 7px 20px;
+  }
+  .appeal h2 { font-size:clamp(13px,3.8vw,15px); text-wrap:balance; }
+  .appeal__donate { font-size:12px; }
+}

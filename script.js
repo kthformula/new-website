@@ -17,6 +17,20 @@ if (heroVideo) {
   });
 }
 
+// The campaign strip appears on the homepage only.
+const appeal = document.querySelector('.appeal');
+if (appeal) {
+  const dismissal = 'kthfs-break-in-appeal-dismissed';
+  try { appeal.hidden = sessionStorage.getItem(dismissal) === 'yes'; } catch {}
+  appeal.querySelector('.appeal__close').addEventListener('click', () => {
+    appeal.hidden = true;
+    try { sessionStorage.setItem(dismissal, 'yes'); } catch {}
+  });
+  new ResizeObserver(() => {
+    appeal.parentElement.style.setProperty('--appeal-height', appeal.offsetHeight + 'px');
+  }).observe(appeal);
+}
+
 // ---------- Nav: shadow on scroll ----------
 const nav = document.getElementById('anav');
 const onScroll = () => {
