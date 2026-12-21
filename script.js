@@ -32,10 +32,20 @@ const navLinks = document.querySelector('.anav__links');
 if (navToggle && navLinks && nav) {
   const mobileNav = window.matchMedia('(max-width: 1000px)');
   const pageContent = document.querySelectorAll('body > main, body > footer');
+  const shade = document.createElement('div');
+  shade.className = 'anav__shade';
+  shade.setAttribute('aria-hidden', 'true');
+  nav.after(shade);
+  navLinks.setAttribute('aria-label', 'Main');
+  const updateMenuLabel = () => {
+    navToggle.setAttribute('aria-label', nav.classList.contains('is-open') ? 'Close menu' : 'Open menu');
+  };
+  updateMenuLabel();
   const closeNav = (restoreFocus = false) => {
     if (restoreFocus) navToggle.focus();
     nav.classList.remove('is-open');
     navLinks.inert = mobileNav.matches;
+    updateMenuLabel();
     navToggle.setAttribute('aria-expanded', 'false');
     document.body.classList.remove('is-nav-open');
     pageContent.forEach((element) => { element.inert = false; });
@@ -43,12 +53,18 @@ if (navToggle && navLinks && nav) {
   const openNav = () => {
     nav.classList.add('is-open');
     navLinks.inert = false;
+    updateMenuLabel();
+    navLinks.scrollTop = 0;
     navToggle.setAttribute('aria-expanded', 'true');
     document.body.classList.add('is-nav-open');
     pageContent.forEach((element) => { element.inert = true; });
     navLinks.querySelector('a').focus({ preventScroll: true });
   };
   navLinks.inert = mobileNav.matches;
+  shade.addEventListener('click', () => closeNav(true));
+  nav.addEventListener('click', (event) => {
+    if (event.target === nav && nav.classList.contains('is-open')) closeNav(true);
+  });
   navToggle.addEventListener('click', () => {
     nav.classList.contains('is-open') ? closeNav(true) : openNav();
   });
@@ -323,7 +339,21 @@ const marObs = new IntersectionObserver(
   },
   { threshold: 0 }
 );
-document.querySelectorAll('.apart__track').forEach((el) => marObs.observe(el));
+document.querySelectorAll('.apart__track').forEach((track) => {
+  marObs.observe(track);
+  const banner = track.closest('.apart__marq');
+  if (!banner || !track.getAnimations) return;
+  // Change playback speed without reinterpreting elapsed time as a new position.
+  const speed = rate => {
+    const slide = track.getAnimations().find(a => a.animationName === 'aPartSlide');
+    slide?.updatePlaybackRate?.(rate);
+  };
+  banner.addEventListener('pointerenter', event => {
+    if (event.pointerType !== 'touch') speed(0.5);
+  });
+  banner.addEventListener('pointerleave', () => speed(1));
+  banner.addEventListener('pointercancel', () => speed(1));
+});
 
 // ---------- Horizontal carousel (shared: team photos, Instagram feed) ----------
 document.querySelectorAll('.acarousel').forEach((carousel) => {
@@ -434,7 +464,9 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
   // sections / headers / headings get a subtle reveal
   autoReveal('.vsh, .ash',                 'reveal-left');
   autoReveal('h2',                         'reveal');
-  autoReveal('.jwhy, .jfit, .jwork, .jseason, .ajoin, .jfaq, .carfeature, .carlist', 'reveal');
+  // Reveal individual archive cards only. The full single-column list
+  // can be too tall to reach the observer threshold on a phone.
+  autoReveal('.jwhy, .jfit, .jwork, .jseason, .ajoin, .jfaq, .carfeature', 'reveal');
 
   // Amber emphasis text shimmer
   document.querySelectorAll(
@@ -654,21 +686,32 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
     }
   };
 
-  // pick the section whose top is closest to just below the sticky nav
-  const spyObs = new IntersectionObserver(
-    (entries) => {
-      const visible = entries
-        .filter((e) => e.isIntersecting)
-        .map((e) => e.target)
-        .sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
-      if (visible[0]) setActive(visible[0].id);
-    },
-    {
-      rootMargin: '-150px 0px -55% 0px',
-      threshold: 0,
+  // Keep the highlighted subgroup aligned with the visible heading,
+  // even when the sticky controls wrap or the page jumps several sections.
+  let current, frame = 0;
+  const syncSection = () => {
+    frame = 0;
+    const edge = window.scrollY + teamNav.getBoundingClientRect().bottom + 56;
+    let active = sections[0].id;
+    for (const section of sections) {
+      // The entrance animation moves the drawn heading 40px below its layout position.
+      let top = 0;
+      for (let node = section; node; node = node.offsetParent) top += node.offsetTop;
+      if (top > edge) break;
+      active = section.id;
     }
-  );
-  sections.forEach((s) => spyObs.observe(s));
+    if (active !== current) {
+      current = active;
+      setActive(active);
+    }
+  };
+  const scheduleUpdate = () => {
+    if (!frame) frame = requestAnimationFrame(syncSection);
+  };
+  window.addEventListener('scroll', scheduleUpdate, { passive: true });
+  window.addEventListener('resize', scheduleUpdate);
+  window.addEventListener('load', scheduleUpdate);
+  scheduleUpdate();
 
   // smooth scroll on chip click (CSS scroll-margin-top handles offset)
   chips.forEach((c) => {
@@ -677,9 +720,111 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
       const target = document.getElementById(id);
       if (!target) return;
       e.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      let top = 0;
+      for (let node = target; node; node = node.offsetParent) top += node.offsetTop;
+      top -= document.querySelector('.anav').offsetHeight + teamNav.offsetHeight + 18;
+      window.scrollTo({top, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
       history.replaceState(null, '', '#' + id);
+      current = id;
       setActive(id);
     });
   });
+})();
+
+// Desktop gallery shared by the homepage cars and the Cars archive.
+(() => {
+  const tiles = Array.from(document.querySelectorAll('.hcar:not(.hcar--archive), .carfeature__photo, .carcard'));
+  if (!tiles.length || !window.HTMLDialogElement) return;
+  const desktop = matchMedia('(min-width: 1001px)');
+  const items = tiles.map(tile => {
+    const home = tile.matches('.hcar');
+    const card = tile.closest('.carfeature__card') || tile;
+    const photo = card.querySelector('[data-car-photo],.hcar__photo');
+    const name = card.querySelector('.carfeature__name,.carcard__name,.hcar__name').textContent.trim();
+    const year = card.querySelector('.carfeature__year,.carcard__year,.hcar__year').textContent.trim();
+    return {tile, home, photo, name, year, src:photo.dataset.carPhoto || photo.querySelector('img').src};
+  });
+  const modal = document.createElement('dialog');
+  modal.className = 'car-view';
+  modal.setAttribute('aria-labelledby','car-view-name');
+  modal.innerHTML = `
+    <button type="button" class="car-view__close" aria-label="Close photo" autofocus>×</button>
+    <button type="button" class="car-view__prev" aria-label="Previous car">←</button>
+    <figure>
+      <img alt="">
+      <figcaption aria-live="polite">
+        <strong id="car-view-name"></strong>
+        <span class="car-view__year"></span>
+        <a>View on Cars page ↗</a>
+      </figcaption>
+    </figure>
+    <button type="button" class="car-view__next" aria-label="Next car">→</button>`;
+  document.body.append(modal);
+  let index = 0;
+  const image = modal.querySelector('img'), details = modal.querySelector('a');
+  image.addEventListener('load', () => {
+    image.classList.toggle('car-view__small', image.naturalWidth < 800);
+  });
+  function show(n) {
+    const step = n < index ? -1 : 1;
+    for (let i=0; i<items.length; i++) {
+      const candidate = (n + i*step + items.length*2) % items.length;
+      if (items[candidate].tile.classList.contains('car-enlarge')) {
+        index = candidate;
+        break;
+      }
+    }
+    const {name,year,src,home,tile} = items[index];
+    image.alt = name + ' race car';
+    image.src = src;
+    modal.querySelector('strong').textContent = name;
+    modal.querySelector('.car-view__year').textContent = year;
+    details.hidden = !home;
+    if (home) details.setAttribute('href',tile.getAttribute('href'));
+    if (!modal.open) modal.showModal();
+  }
+  modal.querySelector('.car-view__prev').onclick = () => show(index - 1);
+  modal.querySelector('.car-view__next').onclick = () => show(index + 1);
+  modal.querySelector('.car-view__close').onclick = () => modal.close();
+  modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
+  modal.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      show(index + (e.key === 'ArrowRight' ? 1 : -1));
+    }
+  });
+  const refresh = () => {
+    if (!desktop.matches && modal.open) modal.close();
+    items.forEach(({tile,home,photo,name}) => {
+      const active = desktop.matches && (home || photo.classList.contains('has-photo'));
+      tile.classList.toggle('car-enlarge',active);
+      if (active) {
+        tile.removeAttribute('aria-hidden');
+        tile.setAttribute('aria-haspopup','dialog');
+        tile.setAttribute('aria-label','Enlarge ' + name + ' photo');
+        if (!home) { tile.tabIndex=0; tile.setAttribute('role','button'); }
+      } else {
+        tile.removeAttribute('aria-haspopup');
+        tile.removeAttribute('aria-label');
+        if (!home) { tile.removeAttribute('tabindex'); tile.removeAttribute('role'); }
+        if (tile === photo) tile.setAttribute('aria-hidden','true');
+      }
+    });
+  };
+  items.forEach(({tile,home,photo}, i) => {
+    if (!home) new MutationObserver(refresh).observe(photo,{attributeFilter:['class']});
+    tile.addEventListener('click',e => {
+      if (!tile.classList.contains('car-enlarge') || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      show(i);
+    });
+    if (!home) tile.addEventListener('keydown',e => {
+      if (desktop.matches && (e.key === 'Enter' || e.key === ' ')) {
+        e.preventDefault();
+        tile.click();
+      }
+    });
+  });
+  desktop.addEventListener('change',refresh);
+  refresh();
 })();
