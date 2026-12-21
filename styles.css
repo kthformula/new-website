@@ -5028,9 +5028,7 @@ div.amem:hover .amem__portrait::after { opacity: 0; }
   inset: 77px 0 auto;
   z-index: 5;
   color: var(--navy);
-  background: rgba(252, 178, 28, .85);
-  -webkit-backdrop-filter: blur(12px);
-  backdrop-filter: blur(12px);
+  background: var(--amber);
 }
 .appeal__inner {
   display:flex;
