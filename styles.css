@@ -4974,7 +4974,14 @@ div.amem:hover .amem__portrait::after { opacity: 0; }
   .ahero.has-hero-photo .ahero__aurora,
   .ahero--team .ahero__aurora { opacity: .25; }
   .ahero.has-hero-photo .ahero__noise,
-  .ahero--team .ahero__noise { opacity: .24; }
+  .ahero--team .ahero__noise {
+    /* Enlarge the dots and their spacing together to retain the same coverage. */
+    transform: scale(1.12);
+    opacity: .24;
+  }
+  body[data-page="join"] .ahero.has-hero-photo::before {
+    filter: brightness(.48) saturate(.9);
+  }
 }
 
 /* Mobile page photos: navy tint above the subject and a deeper fade at the title. */
@@ -5000,9 +5007,8 @@ div.amem:hover .amem__portrait::after { opacity: 0; }
 
   .ahero.has-hero-photo .ahero__noise,
   .ahero--team .ahero__noise {
-    /* Keep the same spacing with softer, finer dots. */
-    background-image: radial-gradient(circle, rgba(255,240,187,.6) .48px, transparent .82px);
-    background-size: 3px 3px;
+    background-image: radial-gradient(circle, rgba(255, 240, 187, .6) .59px, transparent .98px);
+    transform: scale(1.06);
     opacity: .085;
   }
 
