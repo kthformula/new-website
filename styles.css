@@ -4958,6 +4958,25 @@ div.amem:hover .amem__portrait::after { opacity: 0; }
   .jthesis__link { grid-area: auto; margin-top: -6px; }
 }
 
+/* Desktop photo headers: hold the shadows behind the title while letting
+   more of the scene show through the middle of the navy fade. */
+@media (width > 1000px) {
+  .ahero.has-hero-photo::after,
+  .ahero--team::after {
+    background:
+      linear-gradient(90deg, rgba(1, 12, 35, .29), transparent 62%),
+      linear-gradient(180deg,
+        rgba(2, 20, 52, .35),
+        rgba(1, 14, 38, .25) 38%,
+        rgba(1, 14, 38, .31) 62%,
+        rgba(2, 24, 60, .92));
+  }
+  .ahero.has-hero-photo .ahero__aurora,
+  .ahero--team .ahero__aurora { opacity: .25; }
+  .ahero.has-hero-photo .ahero__noise,
+  .ahero--team .ahero__noise { opacity: .24; }
+}
+
 /* Mobile page photos: navy tint above the subject and a deeper fade at the title. */
 @media (max-width: 1000px) {
   .ahero.has-hero-photo::before,
