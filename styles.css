@@ -2777,17 +2777,20 @@ a.ppartner:hover { box-shadow: inset 0 0 0 2px var(--amber); }
   }
   .hero__sub { margin-top: 0; max-width: 62ch; }
   .hero__scroll { display: none; }
+  /* Keep the middle of the footage clear and shade the headline locally. */
   .hero__scrim {
     background:
       linear-gradient(180deg,
-        rgba(2, 24, 60, .55) 0%,
-        rgba(2, 24, 60, .20) 35%,
-        rgba(2, 24, 60, .43) 54%,
-        rgba(2, 24, 60, .70) 75%,
-        rgba(2, 24, 60, .87) 90%,
+        rgba(2, 21, 52, .445) 0%,
+        rgba(2, 21, 53, .145) 35%,
+        rgba(2, 21, 52, .325) 54%,
+        rgba(2, 22, 55, .64) 75%,
+        rgba(2, 24, 60, .86) 90%,
         var(--navy) 100%),
-      radial-gradient(ellipse at 12% 65%, rgba(2, 24, 60, .28), transparent 58%);
+      radial-gradient(ellipse 66% 40% at 8% 77%, rgba(1, 11, 30, .22), transparent),
+      radial-gradient(ellipse at 12% 65%, rgba(2, 24, 60, .15), transparent 58%);
   }
+  .hero::after { opacity: .7; }
 }
 
 @media (max-width: 599px) {
@@ -4980,7 +4983,7 @@ div.amem:hover .amem__portrait::after { opacity: 0; }
     opacity: .24;
   }
   body[data-page="join"] .ahero.has-hero-photo::before {
-    filter: brightness(.48) saturate(.9);
+    filter: brightness(.53) saturate(.9);
   }
 }
 
@@ -4993,17 +4996,20 @@ div.amem:hover .amem__portrait::after { opacity: 0; }
 
   /* Keep the shadow detail in the indoor workshop photo. */
   body[data-page="join"] .ahero.has-hero-photo::before {
-    filter: brightness(.76) saturate(.9);
+    filter: brightness(.82) saturate(.9);
   }
 
   .ahero.has-hero-photo::after,
   .ahero--team::after {
     background: linear-gradient(180deg,
-      rgba(2, 24, 60, .31),
-      rgba(2, 24, 60, .37) 43%,
-      rgba(2, 24, 60, .55) 66%,
+      rgba(2, 21, 54, .29),
+      rgba(1, 17, 44, .31) 43%,
+      rgba(1, 18, 46, .52) 66%,
       rgba(2, 24, 60, .92));
   }
+
+  .ahero.has-hero-photo .ahero__aurora,
+  .ahero--team .ahero__aurora { opacity: .30; }
 
   .ahero.has-hero-photo .ahero__noise,
   .ahero--team .ahero__noise {
