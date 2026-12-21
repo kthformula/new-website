@@ -5022,25 +5022,15 @@ div.amem:hover .amem__portrait::after { opacity: 0; }
   .ahero--team .ahero__blob { animation: none; }
 }
 
-/* The announcement scrolls with the page below the site's fixed navigation. */
-main:has(> .appeal:not([hidden])) { padding-top: 77px; }
+/* The fundraiser scrolls over the hero, below the fixed navigation. */
 .appeal {
-  position:relative;
-  isolation:isolate;
-  overflow:hidden;
-  color:var(--navy);
-  background:var(--amber);
-}
-.appeal::before {
-  position:absolute;
-  content:"";
-  z-index:-1;
-  inset:0 -5% 0 auto;
-  width:31%;
-  transform:skewX(-19deg);
-  background:conic-gradient(var(--navy) 25%,transparent 0 50%,var(--navy) 0 75%,transparent 0) 0 0/44px 44px;
-  opacity:.085;
-  mask-image:linear-gradient(to right,transparent,#000);
+  position: absolute;
+  inset: 77px 0 auto;
+  z-index: 5;
+  color: var(--navy);
+  background: rgba(252, 178, 28, .85);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
 }
 .appeal__inner {
   display:flex;
@@ -5075,20 +5065,32 @@ main:has(> .appeal:not([hidden])) { padding-top: 77px; }
 }
 .appeal__close:hover { background:#02183c12; }
 .appeal__close:focus-visible { outline:2px solid var(--navy); outline-offset:-4px; }
-@media(min-width:1001px) {
+@media (min-width: 1001px) {
   .appeal:not([hidden]) + .hero {
-    min-height:max(510px,calc(100svh - 77px - var(--appeal-height,46px)));
-    padding-top:clamp(50px,7vh,90px);
-    padding-bottom:clamp(60px,9vh,110px);
+    padding-top: calc(77px + var(--appeal-height, 46px) + clamp(50px, 7vh, 90px));
+    padding-bottom: clamp(60px, 9vh, 110px);
   }
 }
-@media(max-width:1000px) {
-  main:has(> .appeal:not([hidden])) { padding-top:71px; }
-  .appeal:not([hidden]) + .hero { padding-top:0; }
-  .appeal__close { right:6px; }
+@media (max-width: 1000px) {
+  .appeal { top: 71px; }
+  .appeal__close { right: 6px; }
+
+  /* Keep the square video intact. Use its poster behind the mobile nav. */
+  .appeal + .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 71px;
+    background: url("hero-mobile-poster.webp") center 35% / cover;
+    opacity: .8;
+  }
 }
-@media(max-width:700px) {
-  .appeal::before { width:42%;background-size:36px 36px; }
+@media (min-width: 600px) and (max-width: 1000px) and (orientation: landscape) {
+  .appeal:not([hidden]) + .hero .hero__content {
+    padding-top: calc(16px + var(--appeal-height, 82px));
+  }
+}
+@media (max-width: 700px) {
   .appeal__inner {
     flex-direction:column;
     align-items:flex-start;
