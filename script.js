@@ -3,6 +3,20 @@
    Scroll-triggered reveals + animated number counters + marquee pausing.
    ======================================================================== */
 
+// Use the matching first frame and reselect the video if the layout switches.
+const heroVideo = document.querySelector('.hero__video');
+if (heroVideo) {
+  const mobileVideo = window.matchMedia('(max-width: 1000px)');
+  const setPoster = () => {
+    heroVideo.poster = mobileVideo.matches ? 'hero-mobile-poster.webp' : 'hero-poster.webp';
+  };
+  setPoster();
+  mobileVideo.addEventListener('change', () => {
+    setPoster();
+    heroVideo.load();
+  });
+}
+
 // ---------- Nav: shadow on scroll ----------
 const nav = document.getElementById('anav');
 const onScroll = () => {
@@ -112,10 +126,18 @@ const tryLoadImage = (src, onLoad) => {
 };
 
 document.querySelectorAll('.ahero[data-hero-photo]').forEach((hero) => {
-  tryLoadImage(hero.dataset.heroPhoto, (src) => {
-    hero.style.setProperty('--hero-photo', `url("${src}")`);
-    hero.classList.add('has-hero-photo');
-  });
+  const mobile = window.matchMedia('(max-width: 1000px)');
+  const photoSource = () => mobile.matches && hero.dataset.mobilePhoto
+    ? hero.dataset.mobilePhoto : hero.dataset.heroPhoto;
+  const setPhoto = () => {
+    tryLoadImage(photoSource(), (src) => {
+      if (src !== photoSource()) return;
+      hero.style.setProperty('--hero-photo', 'url("' + src + '")');
+      hero.classList.add('has-hero-photo');
+    });
+  };
+  setPhoto();
+  if (hero.dataset.mobilePhoto) mobile.addEventListener('change', setPhoto);
 });
 
 document.querySelectorAll('[data-car-photo]').forEach((box) => {
@@ -413,9 +435,6 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
   autoReveal('.vsh, .ash',                 'reveal-left');
   autoReveal('h2',                         'reveal');
   autoReveal('.jwhy, .jfit, .jwork, .jseason, .ajoin, .jfaq, .carfeature, .carlist', 'reveal');
-
-  // Also give some elements the ken-burns effect
-  document.querySelectorAll('.ahero--team').forEach((el) => el.classList.add('ken-burns'));
 
   // Amber emphasis text shimmer
   document.querySelectorAll(

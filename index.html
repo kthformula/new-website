@@ -6,10 +6,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <link rel="icon" type="image/png" href="/favicon.png" />
 <title>KTH Formula Student</title>
+<link rel="preload" as="image" href="hero-mobile-poster.webp" media="(max-width: 1000px)" type="image/webp" fetchpriority="high" />
+<link rel="preload" as="image" href="hero-poster.webp" media="(width > 1000px)" type="image/webp" fetchpriority="high" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="styles.css?v=mobile-hero-1" />
 </head>
 <body>
 
@@ -36,19 +38,21 @@
 <main>
 <!-- =============== HERO =============== -->
 <section class="hero" id="hero">
-  <video
-    class="hero__video"
-    autoplay
-    muted
-    loop
-    playsinline
-    preload="auto"
-    poster=""
-  >
-    <source src="hero.mp4" type="video/mp4" />
-  </video>
+  <div class="hero__media">
+    <video
+      class="hero__video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+    >
+      <source src="hero-mobile.mp4" media="(max-width: 1000px)" type="video/mp4" />
+      <source src="hero.mp4?v=e9673b2d" type="video/mp4" />
+    </video>
 
-  <div class="hero__scrim" aria-hidden="true"></div>
+    <div class="hero__scrim" aria-hidden="true"></div>
+  </div>
 
   <div class="hero__content">
     <h1 class="hero__title">
@@ -413,6 +417,6 @@
   </div>
 </footer>
 
-<script src="script.js"></script>
+<script src="script.js?v=mobile-hero-1"></script>
 </body>
 </html>
