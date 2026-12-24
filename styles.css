@@ -5090,11 +5090,20 @@ div.amem:hover .amem__portrait::after { opacity: 0; }
 }
 @media (max-width: 700px) {
   .appeal__inner {
-    flex-direction:column;
-    align-items:flex-start;
-    gap:2px;
-    padding:11px 50px 7px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 8px 50px 5px clamp(14px, 4.8vw, 20px);
   }
-  .appeal h2 { font-size:clamp(13px,3.8vw,15px); text-wrap:balance; }
-  .appeal__donate { font-size:12px; }
+  .appeal h2 {
+    font-size: clamp(13px, 3.5vw, 15px);
+    text-wrap: balance;
+  }
+  .appeal__donate { font-size: 12px; }
+  /* Keep a generous tap area while leaving the close button separate. */
+  .appeal__donate::before {
+    content: "";
+    position: absolute;
+    inset: 0 50px 0 0;
+  }
 }
